@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — 198 ranked · 758 scanned</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="band">
+  <div class="band-inner">
+    <div class="title-row">
+      <h1>Token Radar</h1>
+      <p class="scope-sub">758 scanned · 198 ranked · watchlist 40/40 · snapshot 2026-11-14</p>
+      <p class="checksum">checksum d0bf714c</p>
+    </div>
+    <section class="kpis" id="kpis" aria-label="Headline model statistics"></section>
+    <div class="lane" role="img" aria-label="Accounting: 198 ranked, 416 live-token, 144 set aside, of 758 scanned">
+      <div class="lane-seg lane-ranked" style="width:26.12%"><strong>198</strong> ranked</div>
+      <div class="lane-seg lane-live" style="width:54.88%"><strong>416</strong> live-token</div>
+      <div class="lane-seg lane-aside" style="width:19.00%"><strong>144</strong> set aside</div>
+    </div>
+  </div>
+</header>
+
+<main class="app" id="app">
+  <nav class="deck deck-tabs" aria-label="Board tabs">
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <label class="search"><span class="sr">Search protocol, category or chain</span>
+      <input id="search" type="search" placeholder="Search protocol…" autocomplete="off">
+    </label>
+  </nav>
+  <div class="deck deck-controls" aria-label="Board controls">
+    <label class="ctl"><span class="sr">Category</span><select id="f-category"></select></label>
+    <label class="ctl"><span class="sr">Chain</span><select id="f-chain"></select></label>
+    <label class="ctl"><span class="sr">Verdict (at 7% drop reference)</span><select id="f-verdict"></select></label>
+    <label class="ctl"><span class="sr">Sort board</span><select id="f-sort"></select></label>
+    <div class="drop" role="group" aria-label="Assumed drop percent for Net per hour">
+      <span class="drop-label">Drop</span>
+      <button type="button" data-drop="3.5">3.5%</button><button type="button" data-drop="7">7%</button><button type="button" data-drop="14">14%</button>
+    </div>
+    <button type="button" id="reset" class="btn">Reset</button>
+    <button type="button" id="dl-csv" class="btn">CSV</button>
+    <button type="button" id="dl-json" class="btn">JSON</button>
+  </div>
+  <p class="scope-line" id="scope-line" aria-live="polite"></p>
+  <section class="split" id="split">
+    <div class="board" id="board" role="listbox" aria-label="Ranked protocols"></div>
+    <aside class="detail" id="detail" aria-label="Selected protocol detail"></aside>
+  </section>
+  <section class="model" id="model" hidden></section>
+</main>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
